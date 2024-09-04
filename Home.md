@@ -65,9 +65,9 @@ Thinking Physics | Caroll Epstein|/books/thinking-practically.pdf|<br>
 
 <details>
 <summary>Sách Tiếng Việt Bồi Dưỡng HSG Vật lý trình độ cấp Olympic khu vực, quốc gia và quốc tế</summary>
-- Cơ học 1|P.F.I.E.V|/books/PFIEV/PFIEV-mechanic-1.pdf|Nhà xuất bản Giáo dục <br>
+Cơ học 1|P.F.I.E.V|/books/PFIEV/PFIEV-mechanic-1.pdf|Nhà xuất bản Giáo dục <br>
 
-- Cơ học 2|P.F.I.E.V|/books/PFIEV/PFIEV-mechanic-2.pdf|Nhà xuất bản Giáo dục<br>
+Cơ học 2|P.F.I.E.V|/books/PFIEV/PFIEV-mechanic-2.pdf|Nhà xuất bản Giáo dục<br>
 
 Nhiệt động học 1|P.F.I.E.V|/books/PFIEV/PFIEV-thermodynamic-1.pdf|Nhà xuất bản Giáo dục<br>
 
