@@ -1,4 +1,4 @@
-![Logo](https:/physx-cnh.com/image/logo.png)
+![Logo](https://physx-cnh.com/image/logo.png)
 
 1. [PhysX-CNH là gì?](#physx-cnh-là-gì) 
 
