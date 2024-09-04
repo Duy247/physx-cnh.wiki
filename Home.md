@@ -1,7 +1,8 @@
-1. [PhysX-CNH là gì?](#gioi-thieu) 
+1. [PhysX-CNH là gì?](#physx-cnh-là-gì) 
 
-# Giới thiệu
-Đây là trang wiki của PhysX-CNH.
+# PhysX-CNH Là Gì?
 
-Trang wiki sẽ bao gồm giải thích về cấu trúc dữ liệu của trang web, cũng như cách thực hiện các thay đổi nhằm đóng góp cho trang web.
+PhysX-CNH là một dự án cá nhân do cá nhân Văn Thành Duy - một cựu học sinh chuyên lý Chuyên Nguyễn Huệ khởi đầu. Với mục tiêu tạo ra một trang web hỗ trợ việc học tập và ôn luyện của các học sinh chuyên lý, hướng tới các kỳ thi chọn Học sinh giỏi hay Olympic Vật lý cấp khu vực và quốc tế.
+
+
 
