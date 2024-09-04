@@ -13,7 +13,7 @@ PhysX-CNH là một dự án cá nhân do Văn Thành Duy - một cựu học si
 
 PhysX-CNH hướng tới mục tiêu cung cấp cho các học sinh chuyên lý một công cụ truy cập tài liệu nhanh chóng và tiện lợi hoàn toàn miễn phí. Ưu tiên hàng đầu của PhysX-CNH là chất lượng của các tài liệu và tốc độ truy cập cao, để học sinh có thể truy cập mọi lúc mọi nơi *nếu* có kết nối Internet.
 
-# PhysX-CNH Giải Quyết Vấn Đề Gì ?
+# PhysX-CNH Giải Quyết Vấn Đề Gì?
 
 - Học sinh theo học bộ môn Vật lý khi cần chuẩn bị rất nhiều tài liệu bộ môn, trong số đó là các đầu sách, tài liệu, handouts, các đề thi và đáp án,... PhysX-CNH sẽ cung cấp cho học sinh tất cả.
 - Việc sưu tầm tài liệu tốn nhiều thời gian, đặc biệt với các em học sinh mới nhập học, các em sẽ không biết tài liệu nào nên tìm đọc. PhysX-CNH đã có sẵn tất cả tài liệu được gợi ý bởi những cựu học sinh từng tham gia các kỳ thi HSG Vật lý cấp Quốc gia và quốc tế.
