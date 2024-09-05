@@ -81,7 +81,7 @@ Tài nguyên web-based là tài nguyên Web Copy của một trang web nhất đ
 
 ## Đóng góp tài liệu
 
-Các tài liệu ôn tập, sách , tạp chí vật lý chính là các nội dung chính trên trang web, dô dự án còn non trẻ về mặt thời gian, nên số lượng cũng như chất lượng các tài liệu vẫn còn nhiều hạn chế. Người dùng có thể đóng góp tài liệu dưới dạng :
+Các tài liệu ôn tập, sách , tạp chí vật lý chính là các nội dung chính trên trang web, do dự án còn non trẻ về mặt thời gian, nên số lượng cũng như chất lượng các tài liệu vẫn còn nhiều hạn chế. Người dùng có thể đóng góp tài liệu dưới dạng :
 - PDF - Thông qua pull request hoặc gửi Mail
 - Word - doc, docx : Thông qua gửi Mail cho [Văn Thành Duy](mailto:duy5a247@gmail.com), cá nhân Văn Thành Duy sẽ tự convert file sang PDF và đưa lên trang web
 - epub - Thông qua gửi Mail cho [Văn Thành Duy](mailto:duy5a247@gmail.com)
