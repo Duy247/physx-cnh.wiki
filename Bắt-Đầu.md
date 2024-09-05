@@ -29,13 +29,13 @@ Sau khi repository đã được clone hoàn chỉnh, sử dụng một trình I
 
 ## Tạo branch cá nhân
 
-Đầu tiên, để việc người dùng thực hiện lên phiên bản clone repository có ý nghĩa, người dùng cần tạo một branch riêng cho bản thân để thực hiện các thay đổi.
+Đầu tiên, để việc người dùng thực hiện thay đổi lên phiên bản clone repository có ý nghĩa, người dùng cần tạo một branch riêng cho bản thân để thực hiện các thay đổi.
 
 ```cmd
 git checkout -b <branch_name> 
 ```
 
-Khi thực hiện các thay đổi trên repository đã clone về, người dùng không thực hiện thay đổi trực tiếp lên repository PhysX-CNH mà chỉ đang thay đổi các tệp tin đang được lưu trên máy tính, nói cách khác là lên branch của bản thân. Tại thời điểm này, nếu thực hiện đóng góp nội dung hay sửa đổi, branch của người dùng sẽ cần được *commit*, *push* và *merge* vào repository gốc.
+Khi thực hiện các thay đổi trên repository đã clone về, người dùng không thực hiện thay đổi trực tiếp lên repository PhysX-CNH mà chỉ đang thay đổi các tệp tin được lưu trên máy tính, nói cách khác là lên branch của bản thân. Tại thời điểm này, nếu thực hiện đóng góp nội dung hay sửa đổi, branch của người dùng sẽ cần được *commit*, *push* và *merge* vào repository gốc.
 
 ## Source control
 
