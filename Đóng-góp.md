@@ -157,7 +157,7 @@ Sách : `Tên sách <br> Mô tả ngắn | Tên tác giả | /books/<tên file>.
 
 Tài liệu và handout : `Tên tài liệu <br> Mô tả ngắn | Tên tác giả | /materials/handouts/<tên file>.pdf `
 
-Đề và đáp án : `Tên tài liệu <br> Mô tả ngắn | Tên tác giả | /materials/<tên file>.pdf `
+Đề và đáp án : `Tên tài liệu <br> Mô tả ngắn | Tên nguồn | /materials/<tên file>.pdf `
 
 Tạp chí : `Số tạp chí <br> Mô tả ngắn | Tên Nhà xuất bản | /materials/<tên tạp chí>/<tên số tạp chí>.pdf`
 
