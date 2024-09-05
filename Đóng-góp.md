@@ -8,7 +8,7 @@ Người dùng khi thực hiện thay đổi và muốn đóng góp vào branch 
 2. [Đóng góp nội dung](#đóng-góp-nội-dung)
 # Cấu Trúc Dữ Liệu
 
-Người đóng góp nội dung cho trang web chỉ cần quang tâm đến thư mục `physics`
+Người đóng góp nội dung cho trang web chỉ cần quan tâm đến thư mục `physics`
 ```
 - physx-cnh
 	- blog
