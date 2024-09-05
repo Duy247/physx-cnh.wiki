@@ -106,13 +106,13 @@ Dưới đây là 1 ví dụ đóng góp 1 tài liệu tiếng anh:
 
 Người dùng đang có một tài liệu tiếng anh (thật ra là tiếng Trung)
 
-![image](https://i.ibb.co/5n49C2g/image.png)
+![image](https://i.imgur.com/IrVKgAC.png)
 
 Người dùng xác định mục sách này là sách tiếng anh (thật ra là tiếng Trung 😉), trình độ của sách nằm ở trình độ sau vòng 2 Thành phố cho tới VPhO, vì thế sách sẽ thuộc về mục "Sách tiếng anh vòng 2 thành phố /HSGQG". 
 
 Copy và paste tệp PDF vào thư mục `books`
 
-![books](https://i.ibb.co/P90sQ9F/image.png)
+![books](https://i.imgur.com/l9EFbBG.png)
 
 Sau đó, bổ sung thông tin của sách trong file txt tương ứng `books-vpho-en.txt` theo cú pháp
 `Tên sách <br> Mô tả ngắn | Tên tác giả | Đường dẫn sách | Nhà xuất bản`
@@ -123,7 +123,7 @@ Chinese Book <br> A book for PhO training | Unknown Author | /books/chinese_book
 
 Sử dụng Source Control hoặc CLI để xác nhận lại thay đổi
 
-![source](https://i.ibb.co/qsN065H/image.png)
+![source](https://i.imgur.com/mcJ9oIG.png)
 
 Commit bằng nút "Commit", hoặc đối với CLI, sau khi đã xác nhận thay đổi
 ```cmd
@@ -133,7 +133,7 @@ git push
 
 Sau khi đã push thay đổi, quay trở lại Github và tạo pull request
 
-![pull](https://i.ibb.co/TMh6B7Z/image.png)
+![pull](https://i.imgur.com/noz7f8S.png)
 
 Ấn Create pull request, sau đó yêu cầu sẽ được đánh giá và thông qua bởi Văn Thành Duy.
 
