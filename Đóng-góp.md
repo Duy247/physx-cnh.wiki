@@ -150,6 +150,7 @@ Khi đưa sách, tài liệu, file PDF vào thư mục physics, người dùng t
 | Tài liệu & Handouts               | Bất kỳ     | /materials/handouts                            | `materials-pho.txt`                       | `/materials/handouts/<tên tài liệu>.pdf` |
 | Đề & Đáp án Olympics              | Bất kỳ     | /materials/                                    | `paper-sol-pho.txt`                       | `/materials/<tên tài liệu>.pdf`          |
 | Tạp chí                           | Bất kỳ     | /materials/<tên tạp chí> <br>(tạo thư mục mới) | `magazines.txt`<br>(thêm từng số tạp chí) | `/materials/<tên tạp chí>/<tên số>.pdf`  |
+
 Cú pháp thêm sách vào file `txt`:
 
 Sách : `Tên sách <br> Mô tả ngắn | Tên tác giả | /books/<tên file>.pdf | Nhà xuất bản`
