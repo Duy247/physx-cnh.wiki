@@ -40,6 +40,7 @@ Khi thực hiện các thay đổi trên repository đã clone về, người d�
 ## Source control
 
 Nếu người dùng sử dụng các trình IDE có tính năng **Source Control** thì có thể dễ dàng theo dõi và quản lý các thay đổi này, ví dụ như với Visual Studio Code 
+
 ![VSC](https://i.imgur.com/VzmhZ9B.png)
 
 Đối với Git và Github CLI, người dùng phải thêm các thay đổi một cách thủ công, sau đó mới có thể theo dõi thay đổi mình đã thực hiện (so sánh với branch gốc `master` trên repository PhysX-CNH)
