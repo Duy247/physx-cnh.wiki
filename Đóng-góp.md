@@ -123,7 +123,7 @@ Chinese Book <br> A book for PhO training | Unknown Author | /books/chinese_book
 
 Sử dụng Source Control hoặc CLI để xác nhận lại thay đổi
 
-![source](https://i.imgur.com/mcJ9oIG.png)
+![source](https://i.imgur.com/rWIBzmD.png)
 
 Commit bằng nút "Commit", hoặc đối với CLI, sau khi đã xác nhận thay đổi
 ```cmd
