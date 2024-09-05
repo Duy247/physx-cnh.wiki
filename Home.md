@@ -42,29 +42,50 @@ Ngoại lệ trên không áp dụng đối với tác phẩm kiến trúc, tác
 
 <details>
 <summary>Sách Bồi Dưỡng HSG Vật lý trình độ cấp Thành phố</summary>
+
 Cơ học 1|Tô Giang|/books/cohoc1.pdf|Bồi dưỡng HSG Vật lí THPT<br>
+
 Cơ học 2|Tô Giang|/books/cohoc2.pdf|Bồi dưỡng HSG Vật lí THPT<br>
+
 Cơ học 3|Tô Giang|/books/cohoc3.pdf|Bồi dưỡng HSG Vật lí THPT<br>
+
 Nhiệt học và vật lí phân tử|Phạm Quý Tư|/books/nhiethocvaphantu.pdf|Bồi dưỡng HSG Vật lí THPT<br>
+
 Điện học 1|Vũ Thanh Khiết - Nguyễn Thế Khôi|/books/dienhoc1.pdf|Bồi dưỡng HSG Vật lí THPT<br>
+
 Điện học 2|Vũ Thanh Khiết|/books/dienhoc2.pdf|Bồi dưỡng HSG Vật lí THPT<br>
+
 Quang học 1|Ngô Quốc Quýnh|/books/quanghoc1.pdf|Bồi dưỡng HSG Vật lí THPT<br>
+
 Quang học 2|Ngô Quốc Quýnh|/books/quanghoc2.pdf|Bồi dưỡng HSG Vật lí THPT<br>
+
 Vật lí hiện đại|Vũ Thanh Khiết|/books/vatlihiendai.pdf|Bồi dưỡng HSG Vật lí THPT<br>
+
 Tài liệu chuyên vật lí 1|Tô Giang - Vũ Thanh Khiết<br>Nguyễn Thế Khôi|/books/tai_lieu_chuyen_1.pdf|<br>
+
 Tài liệu chuyên vật lí 2|Tô Giang - Vũ Thanh Khiết<br>Nguyễn Thế Khôi|/books/tai_lieu_chuyen_2.pdf|<br>
+
 Bài tập Cơ học - Nhiệt học|Vũ Thanh Khiết|/books/bt_co_nhiet.pdf|Bồi dưỡng HSG Vật lí THPT<br>
+
 Bài tập Điện học - Quang học<br>Vật lí hiện đại|Vũ Thanh Khiết|/books/bt_dien_quang_hien_dai.pdf|Bồi dưỡng HSG Vật lí THPT<br>
+
 Tuyển tập các bài tập vật lý đại cương Irodov<br>Dịch: Lương Duyên Bình, Nguyễn Quang Hậu| /books/irodov-vi.pdf|NXB Đại học và Trung học chuyên nghiệp Hà Nội<br>
+
 Kho vật lý sơ cấp Tập 1|Phạm Vũ Kim Hoàng|/books/kho-vlsc-1.pdf|<br>
+
 Kho vật lý sơ cấp Tập 2|Phạm Vũ Kim Hoàng|/books/kho-vlsc-2.pdf|<br>
+
 Kho vật lý sơ cấp Tập 3|Phạm Vũ Kim Hoàng|/books/kho-vlsc-3.pdf|<br>
+
 Giáo trình vật lý thiên văn|Nguyễn Đình Noãn|/books/vat-ly-thien-van.pdf|NXB Giáo dục Việt Nam<br>
+
 Thinking Physics | Caroll Epstein|/books/thinking-practically.pdf|<br>
+
 </details>
 
 <details>
 <summary>Sách Tiếng Việt Bồi Dưỡng HSG Vật lý trình độ cấp Olympic khu vực, quốc gia và quốc tế</summary>
+
 Cơ học 1|P.F.I.E.V|/books/PFIEV/PFIEV-mechanic-1.pdf|Nhà xuất bản Giáo dục <br>
 
 Cơ học 2|P.F.I.E.V|/books/PFIEV/PFIEV-mechanic-2.pdf|Nhà xuất bản Giáo dục<br>
@@ -120,6 +141,7 @@ Olympic cơ học toàn quốc 2014-2018|Hội cơ học Việt Nam|/books/olymp
 
 <details>
 <summary>Sách Tiếng Anh Bồi Dưỡng HSG Vật lý trình độ cấp Olympic khu vực, quốc gia và quốc tế</summary>
+
 1000 Solved Problems in Modern Physics|Ahmad A. Kamal|/books/1000-solved.pdf| <br>
 
 300 Creative Physics Problems with Solutions|László Holics|/books/300-creative.pdf| <br>
@@ -191,10 +213,12 @@ Thinking Like a Physicist|N Thompson|/books/thinking-like-physicist.pdf| <br>
 A Guide to Physics Problems<br>Part 1: Mechanics, Relativity, and Electrodynamics|Sidney B. Cahn, Boris E. Nadgorny|/books/a_guide_to_physics_problems_1.pdf| <br>
 
 A Guide to Physics Problems<br>Part 2: Thermodynamics, Statistical Physics, and Quantum Mechanics|Sidney B. Cahn, Boris E. Nadgorny|/books/a_guide_to_physics_problems_2.pdf| <br>
+
 </details>
 
 <details>
 <summary>Tài liệu và Handouts</summary>
+
 Ý tưởng giải toán chuyển động|Nguyễn Ngọc Tuấn - ĐHBKHN<br> aka tuanphysics|/materials/handouts/y-tuong-giai-toan-chuyen-dong.pdf|<br>
 
 Khối tâm và momen quán tính vật rắn bằng tích phân|Source: Tạp chí và Tư liệu vật lý<br>Định dạng LaTeX: Physiad|/materials/handouts/xG.pdf|<br>
@@ -306,6 +330,7 @@ Harvard 90 Weekly Problems<br>2002-2004|David Morin|/materials/Havard_weekly_dav
 
 <details>
 <summary>Đề thi và Đáp án Olympic Vật lý khu vực và quốc tế</summary>
+
 Đề & Đáp án một số năm Olympic 30-4| |/materials/30-4.pdf| <br>
 
 Đề & Đáp án một số năm Olympic DH&ĐB Bắc Bộ| |/materials/DH.pdf| <br>
