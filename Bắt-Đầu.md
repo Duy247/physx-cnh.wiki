@@ -54,7 +54,7 @@ git diff master
 ```
 
 Kết quả của ví dụ trên sẽ nhìn thế này
-```cmd
+```
 D:\physx-cnh>git diff master
 diff --git a/test.txt b/test.txt
 new file mode 100644
@@ -79,7 +79,7 @@ Lệnh stage này sẽ chỉ đưa các thay đổi mà người dùng thực hi
 Sau đó người dùng sẽ được review các thay đổi mình đã thực hiện, `y` để đồng ý stage thay đổi 
 
 Ví dụ với thay đổi lên tệp `lessons.txt`
-```cmd
+```
 D:\physx-cnh>git add -p
 diff --git a/physics/lessons.txt b/physics/lessons.txt
 index 52c0184..6c9adb6 100644
