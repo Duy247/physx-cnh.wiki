@@ -25,7 +25,7 @@ PhysX-CNH hướng tới mục tiêu cung cấp cho các học sinh chuyên lý 
 
 ## Cơ Sở Pháp Lý
 
-Vì mục đích công cộng nên pháp luật đã quy định những trường hợp sao chép tác phẩm mà không phải xin phép, trả tiền nhuận bút, thù lao cho tác giả. Cụ thể được quy định tại điểm a, đ thuộc khoản 1 Điều 25 [Luật Sở hữu trí tuệ](https://thuvienphapluat.vn/van-ban/So-huu-tri-tue/Luat-So-huu-tri-tue-2005-50-2005-QH11-7022.aspx)) gồm:
+Vì mục đích công cộng nên pháp luật đã quy định những trường hợp sao chép tác phẩm mà không phải xin phép, trả tiền nhuận bút, thù lao cho tác giả. Cụ thể được quy định tại điểm a, đ thuộc khoản 1 Điều 25 [Luật Sở hữu trí tuệ](https://thuvienphapluat.vn/van-ban/So-huu-tri-tue/Luat-So-huu-tri-tue-2005-50-2005-QH11-7022.aspx) gồm:
 
 - Tự sao chép một bản nhằm mục đích nghiên cứu khoa học, giảng dạy của cá nhân;
 - Sao chép tác phẩm để lưu trữ trong thư viện với mục đích nghiên cứu.
