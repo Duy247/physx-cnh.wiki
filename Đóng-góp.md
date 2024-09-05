@@ -122,7 +122,8 @@ Chinese Book <br> A book for PhO training | Unknown Author | /books/chinese_book
 ```
 
 Sử dụng Source Control hoặc CLI để xác nhận lại thay đổi
-![commit](https://i.ibb.co/qsN065H/image.png)
+
+![source](https://i.ibb.co/qsN065H/image.png)
 
 Commit bằng nút "Commit", hoặc đối với CLI, sau khi đã xác nhận thay đổi
 ```cmd
@@ -131,6 +132,7 @@ git push
 ```
 
 Sau khi đã push thay đổi, quay trở lại Github và tạo pull request
+
 ![pull](https://i.ibb.co/TMh6B7Z/image.png)
 
 Ấn Create pull request, sau đó yêu cầu sẽ được đánh giá và thông qua bởi Văn Thành Duy.
