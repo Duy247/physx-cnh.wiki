@@ -12,16 +12,20 @@ Hiện nay người dùng có thể clone repository bằng Git CLI hoặc Githu
 
 Bắt đầu với việc đi đến đường dẫn mà người dùng muốn lưu repository tại đó và khởi chạy Command Prompt hoặc khởi chạy Command Prompt rồi `cd` tới đường dẫn.
 
+Đầu tiên ,bạn phải fork repo này thành một repo cá nhân của bạn, truy cập vào đường dẫn [này](https://github.com/Duy247/physx-cnh/fork). Sau khi đã fork repo, bạn sẽ clone repo này về máy
+
 Clone repository chỉ cần sử dụng 1 dòng lệnh cơ bản
 
 Với Git CLI, lệnh clone repository PhysX-CNH là 
 ```cmd
-git clone https://github.com/Duy247/physx-cnh.git
+git clone https://github.com/<username>/physx-cnh.git
 ```
 Với Github CLI, lệnh clone có khác biệt
 ```cmd
-gh repo clone Duy247/physx-cnh
+gh repo clone <username>/physx-cnh
 ```
+
+Với `<username>` là tên người dùng GitHub của bạn
 
 Sau khi repository đã được clone hoàn chỉnh, sử dụng một trình IDE, có thể là Visual Studio Code và mở cả tệp của repository.
 
